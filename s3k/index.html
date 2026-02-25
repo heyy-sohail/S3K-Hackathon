@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Text Detector | AI Analysis</title>
+    <meta name="description"
+        content="State-of-the-art AI text detection tool. Instantly identify if a text was written by a human or an AI model like ChatGPT.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p id="loadingText">Initializing AI Model...</p>
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 10px;">This may take a moment on first load
+            (approx. 260MB)</p>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Ai Detector</h1>
+            <p class="subtitle">AI vs. Human Text Analysis</p>
+        </header>
+
+        <main class="main-card">
+            <div class="textarea-container">
+                <textarea id="textInput"
+                    placeholder="Paste the text you want to analyze here... (minimum 50 characters recommended for accuracy)"></textarea>
+            </div>
+
+            <div class="controls">
+                <div class="status-info">
+                    <div id="statusIndicator" class="indicator"></div>
+                    <span id="statusText">Model: Initializing...</span>
+                </div>
+                <button id="detectBtn" disabled>
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Analyze Text
+                </button>
+            </div>
+
+            <div id="resultsSection" class="results-section">
+                <div class="result-header">
+                    <div class="result-title">Analysis Result</div>
+                    <div id="resultBadge" class="badge">Checking...</div>
+                </div>
+
+                <div class="probability-bar-container">
+                    <div id="probBar" class="probability-bar"></div>
+                </div>
+
+                <div class="prob-labels">
+                    <span>Human</span>
+                    <span id="percentageText">0% AI Confidence</span>
+                    <span>AI</span>
+                </div>
+            </div>
+        </main>
+
+
+    </div>
+
+    <!-- Transformers.js CDN -->
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

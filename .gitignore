@@ -1,0 +1,16 @@
+# Python dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# Large Model files (Uncomment if you want to exclude from GitHub)
+# model.safetensors
+# *.bin
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
